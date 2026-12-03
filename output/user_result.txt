@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-03 01:28:21,http://zteres.sn.chinamobile.com:6060/000000001000/5000000004000002226/1.m3u8?channel-id=bestzb&Contentid=5000000004000002226&livemode=1&stbId=3
+2026-12-04 05:20:46,http://zteres.sn.chinamobile.com:6060/000000001000/5000000004000002226/1.m3u8?channel-id=bestzb&Contentid=5000000004000002226&livemode=1&stbId=3
 
 📺央视频道,#genre#
 CCTV-1,http://zteres.sn.chinamobile.com:6060/000000001000/5000000004000002226/1.m3u8?channel-id=bestzb&Contentid=5000000004000002226&livemode=1&stbId=3
@@ -1112,7 +1112,7 @@ CETV-4,http://www.yeqi.eu.org:4000/rtp/233.50.201.172:5140
 广西卫视,http://www.yeqi.eu.org:4000/rtp/233.50.200.41:5140
 广西卫视,http://www.yeqi.eu.org:4000/rtp/233.50.201.49:5140
 广西卫视,https://live.chinacert.cftest5.cn/zgst/?id=guangxi
-广西卫视,http://home.szjim.top:4000/udp/239.253.43.36:5146
+广西卫视,http://nas.lyfkai.cn:19999/rtp/239.69.1.191:10788
 贵州卫视,http://zteres.sn.chinamobile.com:6060/000000001000/5000000004000025843/1.m3u8?channel-id=bestzb&Contentid=5000000004000025843&livemode=1&stbId=3
 贵州卫视,http://tvgslb.hn.chinamobile.com:8089/180000001002/00000000000000020000000000182262/main.m3u8?stbid=
 贵州卫视,http://tvgslb.hn.chinamobile.com:8089/180000001002/00000001000000000010000000040424/main.m3u8?stbid=
@@ -1939,7 +1939,6 @@ CETV-4,http://www.yeqi.eu.org:4000/rtp/233.50.201.172:5140
 第一财经,http://bp-livetytv.bestv.cn/ch/bestvdycj.m3u8
 第一财经,https://mgcn.chinacert.cftest5.cn/608780988
 第一财经,https://itv.809899.xyz/migu.php?id=dycj
-金色频道,http://139.196.151.191:2051/rtp/239.45.1.118:5140
 
 📺电视剧频道,#genre#
 东方影视,http://hlszymgsplive.miguvideo.com:8080/wd_r4/dfl/dianshijuhd/1200/index.m3u8?msisdn=2be6b2ec9fcf10d2c2457e2c710e172c&mdspid=&spid=699212&netType=0&sid=5500002274&pid=2028597139&timestamp=20260630040211&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=617290047&ParentNodeID=-99&assertID=5500002274&client_ip=171.8.79.254&SecurityKey=20260630040211&promotionId=&mvid=5100001715&mcid=500020&playurlVersion=WX-A1-9.6.1.6-SNAPSHOT&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=70e38cd16e7f90fdbd2aadad3476e1b2&sv=10004&ct=android
@@ -2192,10 +2191,10 @@ CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
 杭州明珠,http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/udp/233.50.201.174:5140
 杭州明珠,http://tony.f3322.net:4023/rtp/233.50.201.174:5140
 杭州明珠,http://www.nlmxy.top:4000/rtp/233.50.201.174:5140
-杭州明珠,http://nas.dous.cc:4023/rtp/233.50.201.174:5140
 杭州明珠,http://nas.dous.cc:4023/udp/233.50.201.174:5140
-杭州明珠,http://xnnas.com:4023/udp/233.50.201.174:5140
+杭州明珠,http://nas.dous.cc:4023/rtp/233.50.201.174:5140
 杭州明珠,http://xnnas.com:4023/rtp/233.50.201.174:5140
+杭州明珠,http://xnnas.com:4023/udp/233.50.201.174:5140
 杭州明珠,http://dous.cc:4023/udp/233.50.201.174:5140
 浙江青田,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
 浙江生活,http://huixingy.top:18888/rtsp/220.191.136.24/PLTV/88888913/224/3221229115/10000100000000060000000004799165_0.smil
