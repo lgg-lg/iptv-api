@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-05 11:20:13,http://zteres.sn.chinamobile.com:6060/000000001000/5000000004000002226/1.m3u8?channel-id=bestzb&Contentid=5000000004000002226&livemode=1&stbId=3
+2026-12-06 10:59:13,http://zteres.sn.chinamobile.com:6060/000000001000/5000000004000002226/1.m3u8?channel-id=bestzb&Contentid=5000000004000002226&livemode=1&stbId=3
 
 📺央视频道,#genre#
 CCTV-1,http://zteres.sn.chinamobile.com:6060/000000001000/5000000004000002226/1.m3u8?channel-id=bestzb&Contentid=5000000004000002226&livemode=1&stbId=3
@@ -1380,9 +1380,9 @@ CETV-4,http://www.yeqi.eu.org:4000/rtp/233.50.201.172:5140
 内蒙古卫视,https://live.chinacert.cftest5.cn/zgst/?id=neimenggu
 内蒙古卫视,http://www.yeqi.eu.org:4000/rtp/233.50.201.148:5140
 内蒙古卫视,https://iptv.666230.xyz/公众号睡眼迷离的猫/hbgd.php?id=nmws
-内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 内蒙古卫视,http://tv.laokhome.cn:19000/rtp/232.0.0.111:1234
 内蒙古卫视,http://home.szjim.top:4000/udp/239.77.0.70:5146
+内蒙古卫视,http://www.lfkj88.top:8188/rtp/239.11.0.33:5140
 宁夏卫视,http://mgsp-hs2.live.miguvideo.com:8088/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=e55e9ee71b42d2d7008a152c069625e3&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20260214160236&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=218.28.233.106&SecurityKey=20260214160236&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.2.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f5263139f75506ac2fedab7a71d0f924&sv=10004&ct=android
 宁夏卫视,http://mgsp-yx2.live.miguvideo.com:8088/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=e55e9ee71b42d2d7008a152c069625e3&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20260216040221&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=218.28.233.106&SecurityKey=20260216040221&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.2.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a5b444d74c42b8ed3e737e8b2e205615&sv=10004&ct=android
 宁夏卫视,http://mgsp-hs2.live.miguvideo.com:8088/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=e55e9ee71b42d2d7008a152c069625e3&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20260215160209&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=218.28.233.106&SecurityKey=20260215160209&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.2.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b442bbea0ba0f84d2b7293418c0b16a2&sv=10004&ct=android
@@ -1826,8 +1826,6 @@ CETV-4,http://www.yeqi.eu.org:4000/rtp/233.50.201.172:5140
 东方财经,http://yc.myds.me:35455/itv/5000000007000010003.m3u8?cdn=bestzb
 东方财经,http://www.yeqi.eu.org:4000/rtp/233.50.200.177:5140
 东方财经,http://nas.jqcykj.com:88/shanghai/?id=dfcj
-全纪实,http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0
-全纪实,http://115.150.63.77:9902/tsfile/live/0001_44.m3u8
 全纪实,http://139.196.151.191:2051/rtp/239.45.3.135:5140
 全纪实,http://139.196.151.191/rtp/239.45.3.135:5140
 动漫秀场,http://tvgslb.hn.chinamobile.com:8089/180000001002/32024042210585548805959716256407/main.m3u8?channel-id=ystenlive&Contentid=2210585548805959716256407&livemode=1&stbId=4
@@ -2125,8 +2123,8 @@ CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
 苏州生活资讯,http://314644.xyz:17777/rtp/239.49.8.116:8000
 苏州生活资讯,http://kouki.pro:8888/rtp/239.49.8.116:8000
 苏州生活资讯,http://z.d4p.cn:8000/rtp/239.49.8.116:8000
-苏州生活资讯,http://81.69.15.31:8880/play/1567.m3u8
 苏州生活资讯,http://81.69.15.31:8880/play/1565.m3u8
+苏州生活资讯,http://81.69.15.31:8880/play/1567.m3u8
 苏州生活资讯,rtmp://61.155.203.93/live/c04
 苏州4k,http://live-auth.51kandianshi.com/szgd/csztv4k_fhd.m3u8
 苏州4k,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
@@ -2183,22 +2181,16 @@ CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
 金鹰纪实,http://www.andy-nas.top:8623/rtp/239.76.246.110:1234
 金鹰纪实,http://www.andy-nas.top:8623/rtp/239.76.252.122:9000
 金鹰纪实,http://www.andy-nas.top:8623/rtp/239.76.245.122:1234
-金鹰纪实,http://hiliu.myds.me:18088/rtp/239.69.1.109:10292
 金鹰纪实,http://tv.laokhome.cn:19000/rtp/232.0.0.163:1234
 金鹰纪实,http://nas.yzzdxc.cn:16666/rtp/239.37.0.161:5540
 金鹰纪实,http://kms.yzzdxc.cn:16666/rtp/239.37.0.161:5540
 金鹰纪实,http://vencentnas.com:7088/rtp/239.3.1.58:8156
 金鹰纪实,http://b.xiongnas.top:8888/rtp/239.3.1.58:8156
+金鹰纪实,http://a.xiongnas.top:8888/rtp/239.3.1.58:8156
 杭州综合,http://itv.fj.cn:32/u/tcDFbOiD0wb-IHSDEqJHkNQC/proxy/hangzhou-general.m3u8
 杭州生活,http://itv.fj.cn:32/u/tcDFbOiD0wb-IHSDEqJHkNQC/proxy/hangzhou-life.m3u8
 杭州明珠,http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/udp/233.50.201.174:5140
-杭州明珠,http://tony.f3322.net:4023/rtp/233.50.201.174:5140
 杭州明珠,http://www.nlmxy.top:4000/rtp/233.50.201.174:5140
-杭州明珠,http://nas.dous.cc:4023/udp/233.50.201.174:5140
-杭州明珠,http://nas.dous.cc:4023/rtp/233.50.201.174:5140
-杭州明珠,http://xnnas.com:4023/udp/233.50.201.174:5140
-杭州明珠,http://xnnas.com:4023/rtp/233.50.201.174:5140
-杭州明珠,http://dous.cc:4023/udp/233.50.201.174:5140
 浙江青田,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
 浙江生活,http://huixingy.top:18888/rtsp/220.191.136.24/PLTV/88888913/224/3221229115/10000100000000060000000004799165_0.smil
 浙江生活,http://huixingy.top:18888/rtsp/220.191.136.24/PLTV/88888913/224/3221227778/10000100000000060000000000304143_0.smil
@@ -2337,8 +2329,8 @@ CCTV-5+,http://ha.m-too.top:8333/rtp/239.77.0.87:5146
 广东体育,http://rustdesk.szsun.xyz:8088/udp/239.77.0.112:5146
 广东体育,http://lbyjlt.vv5678.cn:8880/udp/239.77.0.112:5146
 广东体育,http://www.1328099.xyz:9688/udp/239.77.0.112:5146
-广东体育,http://home.szjim.top:4000/udp/239.77.0.112:5146
 广东体育,http://61.145.188.90:50055/udp/239.77.0.112:5146
+广东体育,http://home.szjim.top:4000/udp/239.77.0.112:5146
 广东体育,http://www.3344.uk:8888/rtp/239.77.0.112:5146
 广东体育,http://www.3344.uk:8888/udp/239.77.0.112:5146
 广东体育,http://www.3344.uk:8888/rtp/239.77.0.6:5146
